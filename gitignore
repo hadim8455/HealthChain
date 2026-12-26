@@ -1,0 +1,27 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+build/
+
+# Vite cache
+.vite/
+
+# logs
+*.log
+npm-debug.log*
+
+# environment files (never commit secrets or private keys)
+.env
+.env.*
+
+# local Ganache blockchain data
+healthchain-data/
+ganache-data/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
